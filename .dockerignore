@@ -1,0 +1,8 @@
+.env
+.git
+.gitignore
+vendor
+docs
+capturas
+*.zip
+*.md

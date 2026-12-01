@@ -1,0 +1,12 @@
+{
+    "name": "arkadekeys/proyecto-final",
+    "description": "ArkadeKeys · tienda de juegos físicos y digitales con panel, notificaciones y chat en tiempo real",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "cboden/ratchet": "^0.4.4"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

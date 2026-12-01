@@ -1,0 +1,12 @@
+# Credenciales: nunca se suben
+.env
+
+# Dependencias de Composer (se instalan con "composer install")
+/vendor/
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

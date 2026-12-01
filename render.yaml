@@ -1,0 +1,27 @@
+# Render Blueprint: crea el servicio web a partir del Dockerfile.
+# La base de datos MySQL es externa (Render no ofrece MySQL gratis): ver docs/GUIA_DEPLOY.md
+services:
+  - type: web
+    name: arkadekeys
+    runtime: docker
+    plan: free
+    healthCheckPath: /login.php
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_NAME
+        value: arkadekeys
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: DB_SSL
+        value: "1"
+      - key: APP_URL
+        sync: false
+      - key: APP_SECRETO
+        generateValue: true
+      - key: TRUST_PROXY
+        value: "1"
